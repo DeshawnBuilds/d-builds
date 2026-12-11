@@ -529,7 +529,7 @@ export const worlds: World[] = [
     cta: "Enter the universe",
     url: "https://www.youtube.com/@ACU-STS",
     urlLabel: "Watch on YouTube",
-    links: [{ label: "Make your own → Free guide", href: "/free-guide" }],
+    links: [{ label: "Make your own → The guide", href: "/free-guide" }],
   },
   {
     key: "wcw",

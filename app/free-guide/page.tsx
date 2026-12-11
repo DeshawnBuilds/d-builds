@@ -2,12 +2,12 @@ import type { Metadata } from "next";
 import SignupForm from "@/components/SignupForm";
 
 const subhead =
-  "A free guide for people who've always felt there's something creative in them, but never knew how to get it out.";
+  "A guided first session for people who've always felt there's something creative in them, but never knew how to get it out.";
 
 export const metadata: Metadata = {
-  title: "Awaken the Creator — Free Guide",
+  title: "Awaken the Creator — Coming to Kindle",
   description: subhead,
-  openGraph: { title: "Awaken the Creator — Free Guide", description: subhead },
+  openGraph: { title: "Awaken the Creator — Coming to Kindle", description: subhead },
 };
 
 // What the reader leaves with, in the guide's own words.
@@ -25,7 +25,7 @@ export default function FreeGuidePage() {
           <div className="guide-hero__intro">
             <p className="meta page-hero__label">
               <span className="page-hero__num">01</span>
-              Free guide
+              Coming to Kindle
             </p>
             <h1 id="guide-title" className="page-hero__title guide-hero__title">
               Awaken
@@ -42,10 +42,14 @@ export default function FreeGuidePage() {
               walk away with your first creation, and a one-page Creative Profile so you can keep
               going on your own.
             </p>
+            <p className="guide-hero__body">
+              <span className="ink">Awaken the Creator is coming to Kindle.</span> Join the list and
+              I&rsquo;ll send you the link the day it&rsquo;s live.
+            </p>
             <div className="guide-hero__form">
-              <SignupForm />
+              <SignupForm buttonLabel="Tell me when it’s live" />
               <p className="meta signup__small">
-                Free. Sent straight to your inbox. Unsubscribe anytime.
+                No spam. Unsubscribe anytime.
               </p>
             </div>
           </div>

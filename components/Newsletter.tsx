@@ -5,7 +5,7 @@ import { socialLinks, worlds } from "@/data/site";
 
 type Props = { headingLevel?: "h1" | "h2" };
 
-// Points to the worlds, then offers the free guide signup.
+// Points to the worlds, then offers the email list signup.
 export default function Newsletter({ headingLevel = "h2" }: Props) {
   const id = useId();
   const Heading = headingLevel;
@@ -63,9 +63,9 @@ export default function Newsletter({ headingLevel = "h2" }: Props) {
           </ul>
           <div className="newsletter__signup">
             <p className="newsletter__signup-copy">
-              <span className="ink">Start building your own.</span> Get{" "}
-              <Link href="/free-guide">Awaken the Creator</Link>, my free guide to making your
-              first creative piece with AI.
+              <span className="ink">Start building your own.</span>{" "}
+              <Link href="/free-guide">Awaken the Creator</Link>, my guide to making your first
+              creative piece with AI, is coming to Kindle. Join the list to hear when it&rsquo;s live.
             </p>
             <SignupForm />
           </div>
