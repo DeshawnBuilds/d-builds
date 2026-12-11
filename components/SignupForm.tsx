@@ -7,9 +7,9 @@ type Status = "idle" | "sending" | "success" | "verify" | "error";
 
 type Props = { buttonLabel?: string };
 
-// Email signup for the free guide. Posts to /api/subscribe, which forwards
-// the address to Kit. Kit emails the confirmation and then the guide.
-export default function SignupForm({ buttonLabel = "Get the free guide" }: Props) {
+// Email list signup. Posts to /api/subscribe, which forwards the address
+// to Kit. Kit emails the confirmation.
+export default function SignupForm({ buttonLabel = "Join the list" }: Props) {
   const id = useId();
   const [status, setStatus] = useState<Status>("idle");
   const [error, setError] = useState("");
@@ -18,7 +18,7 @@ export default function SignupForm({ buttonLabel = "Get the free guide" }: Props
   if (status === "verify") {
     return (
       <div className="signup__done" role="status">
-        <p>One last step. Confirm you&rsquo;re a real person and your guide is on the way.</p>
+        <p>One last step. Confirm you&rsquo;re a real person and you&rsquo;re on the list.</p>
         <a href={verifyUrl} target="_blank" rel="noopener" className="btn btn--solid">
           Finish signing up <span aria-hidden="true">↗</span>
         </a>
@@ -31,7 +31,7 @@ export default function SignupForm({ buttonLabel = "Get the free guide" }: Props
       <div className="signup__done" role="status">
         <p>
           Check your inbox &mdash; and your spam or Promotions folder. Confirm your email and
-          your guide is on the way.
+          you&rsquo;re on the list.
         </p>
         <p className="meta signup__small">
           Found it in spam? Mark it &lsquo;Not spam&rsquo; so future emails reach you.
