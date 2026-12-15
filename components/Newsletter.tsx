@@ -65,7 +65,7 @@ export default function Newsletter({ headingLevel = "h2" }: Props) {
             <p className="newsletter__signup-copy">
               <span className="ink">Start building your own.</span>{" "}
               <Link href="/free-guide">Awaken the Creator</Link>, my guide to making your first
-              creative piece with AI, is coming to Kindle. Join the list to hear when it&rsquo;s live.
+              creative piece with AI, is out now on Kindle. Join the list to hear what I build next.
             </p>
             <SignupForm />
           </div>
