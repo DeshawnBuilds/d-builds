@@ -51,9 +51,9 @@ Almost everything lives in `data/site.ts`.
 `/free-guide` and the Follow the Build section use `components/SignupForm.tsx`.
 It posts to `/api/subscribe` (`app/api/subscribe/route.ts`), which validates
 the email and forwards it server-side to Kit as `email_address`. Kit sends the
-confirmation email. *Awaken the Creator* is now sold on Kindle, so the
-`/free-guide` page collects emails for the launch instead of giving the guide
-away; the PDF is not hosted on this site.
+confirmation email. *Awaken the Creator* is sold on Kindle
+(https://www.amazon.com/dp/B0HVZFVK22), so `/free-guide` links to Amazon and
+keeps the signup for general updates; the PDF is not hosted on this site.
 
 - `KIT_FORM_ID` (optional): the Kit form to subscribe people to. Defaults to
   `10089499`.

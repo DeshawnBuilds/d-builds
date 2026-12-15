@@ -1,13 +1,15 @@
 import type { Metadata } from "next";
 import SignupForm from "@/components/SignupForm";
 
+const KINDLE_URL = "https://www.amazon.com/dp/B0HVZFVK22";
+
 const subhead =
   "A guided first session for people who've always felt there's something creative in them, but never knew how to get it out.";
 
 export const metadata: Metadata = {
-  title: "Awaken the Creator — Coming to Kindle",
+  title: "Awaken the Creator — Now on Kindle",
   description: subhead,
-  openGraph: { title: "Awaken the Creator — Coming to Kindle", description: subhead },
+  openGraph: { title: "Awaken the Creator — Now on Kindle", description: subhead },
 };
 
 // What the reader leaves with, in the guide's own words.
@@ -25,7 +27,7 @@ export default function FreeGuidePage() {
           <div className="guide-hero__intro">
             <p className="meta page-hero__label">
               <span className="page-hero__num">01</span>
-              Coming to Kindle
+              Now on Kindle
             </p>
             <h1 id="guide-title" className="page-hero__title guide-hero__title">
               Awaken
@@ -43,11 +45,20 @@ export default function FreeGuidePage() {
               going on your own.
             </p>
             <p className="guide-hero__body">
-              <span className="ink">Awaken the Creator is coming to Kindle.</span> Join the list and
-              I&rsquo;ll send you the link the day it&rsquo;s live.
+              <span className="ink">Awaken the Creator is out now on Kindle.</span> Read it on any
+              phone, tablet or computer with the free Kindle app.
             </p>
             <div className="guide-hero__form">
-              <SignupForm buttonLabel="Tell me when it’s live" />
+              <a href={KINDLE_URL} className="btn btn--solid" target="_blank" rel="noopener">
+                Get it on Kindle · $0.99 <span aria-hidden="true">↗</span>
+              </a>
+              <p className="meta signup__small">Also free to read with Kindle Unlimited.</p>
+            </div>
+            <div className="guide-hero__form">
+              <p className="guide-hero__body">
+                Want to hear what I build next? Join the list.
+              </p>
+              <SignupForm />
               <p className="meta signup__small">
                 No spam. Unsubscribe anytime.
               </p>
