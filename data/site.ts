@@ -561,6 +561,7 @@ export const socialLinks: SocialLink[] = [
 
 // The Dream Series (Theo) has its own YouTube channel.
 export const dreamSeriesUrl = "https://www.youtube.com/@TheDreamSeries1";
+export const dreamSeriesSite = "https://thedreamseries.com";
 
 // ACU films shown on the ACU page. `youtubeId` is the part after "watch?v=".
 export type Film = { title: string; youtubeId: string };
