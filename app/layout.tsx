@@ -19,9 +19,10 @@ const mono = JetBrains_Mono({
   display: "swap",
 });
 
-const siteUrl = process.env.VERCEL_PROJECT_PRODUCTION_URL
-  ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
-  : "http://localhost:3000";
+// Fixed on purpose: this project also serves thedreamseries.com, so Vercel's
+// "production URL" could be either domain.
+const siteUrl =
+  process.env.NODE_ENV === "production" ? "https://www.dbuilds.company" : "http://localhost:3000";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),

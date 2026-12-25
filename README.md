@@ -66,3 +66,10 @@ keeps the signup for general updates; the PDF is not hosted on this site.
 ## Deployment
 
 Deployed on Vercel from `main`. No environment variables are required.
+
+## Theo's site (thedreamseries.com)
+
+`public/dream-series/` is a separate, self-contained page for The Dream Series.
+`next.config.ts` serves it when the visitor's domain is thedreamseries.com, and
+keeps D Builds pages off that domain. To turn on the book button, paste the
+store link into `BOOK.buy` near the bottom of `public/dream-series/index.html`.
