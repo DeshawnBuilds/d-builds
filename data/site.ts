@@ -529,7 +529,10 @@ export const worlds: World[] = [
     cta: "Enter the universe",
     url: "https://www.youtube.com/@ACU-STS",
     urlLabel: "Watch on YouTube",
-    links: [{ label: "Make your own → The guide", href: "/free-guide" }],
+    links: [
+      { label: "New film → Theo", href: "/things/awakened-creators#acu-films-title" },
+      { label: "Make your own → The guide", href: "/free-guide" },
+    ],
   },
   {
     key: "wcw",
@@ -556,9 +559,16 @@ export const socialLinks: SocialLink[] = [
   { label: "X · Articles", href: xUrl, logo: "/worlds/x.jpg" },
 ];
 
+// The Dream Series (Theo) has its own YouTube channel.
+export const dreamSeriesUrl = "https://www.youtube.com/@TheDreamSeries1";
+
 // ACU films shown on the ACU page. `youtubeId` is the part after "watch?v=".
 export type Film = { title: string; youtubeId: string };
 export const films: Film[] = [
+  {
+    title: "The Boy Who Went Looking for a Dream | The Dream Series",
+    youtubeId: "eyR7GUqYHrQ",
+  },
   {
     title: "The Most Dangerous Voice Says \u201cLater\u201d | The Still Kingdom \u2014 Episode 2",
     youtubeId: "u7e4lXUpynA",

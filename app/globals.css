@@ -2758,6 +2758,9 @@ main:focus {
 }
 
 .films__more {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 28px;
   margin-top: 28px;
 }
 
