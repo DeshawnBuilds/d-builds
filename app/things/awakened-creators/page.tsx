@@ -3,7 +3,7 @@ import Link from "next/link";
 import PortalVisual from "@/components/PortalVisual";
 import Placeholder from "@/components/Placeholder";
 import Newsletter from "@/components/Newsletter";
-import { acuSections, films, worlds } from "@/data/site";
+import { acuSections, dreamSeriesUrl, films, worlds } from "@/data/site";
 
 export const metadata: Metadata = {
   title: "Awakened Creators",
@@ -68,7 +68,10 @@ export default function AwakenedCreatorsPage() {
             {worlds.find((w) => w.key === "acu")?.url && (
               <p className="films__more">
                 <a href={worlds.find((w) => w.key === "acu")!.url} target="_blank" rel="noopener">
-                  All films on YouTube <span aria-hidden="true">↗</span>
+                  ACU on YouTube <span aria-hidden="true">↗</span>
+                </a>
+                <a href={dreamSeriesUrl} target="_blank" rel="noopener">
+                  The Dream Series on YouTube <span aria-hidden="true">↗</span>
                 </a>
               </p>
             )}
