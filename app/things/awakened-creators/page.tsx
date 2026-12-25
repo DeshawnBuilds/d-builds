@@ -3,7 +3,7 @@ import Link from "next/link";
 import PortalVisual from "@/components/PortalVisual";
 import Placeholder from "@/components/Placeholder";
 import Newsletter from "@/components/Newsletter";
-import { acuSections, dreamSeriesUrl, films, worlds } from "@/data/site";
+import { acuSections, dreamSeriesSite, dreamSeriesUrl, films, worlds } from "@/data/site";
 
 export const metadata: Metadata = {
   title: "Awakened Creators",
@@ -72,6 +72,9 @@ export default function AwakenedCreatorsPage() {
                 </a>
                 <a href={dreamSeriesUrl} target="_blank" rel="noopener">
                   The Dream Series on YouTube <span aria-hidden="true">↗</span>
+                </a>
+                <a href={dreamSeriesSite} target="_blank" rel="noopener">
+                  Visit Theo&rsquo;s attic <span aria-hidden="true">↗</span>
                 </a>
               </p>
             )}
