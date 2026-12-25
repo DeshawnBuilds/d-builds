@@ -1,0 +1,167 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>The Boy Who Went Looking for a Dream | The Dream Series</title>
+<meta name="description" content="A story for kids and the parents who want to keep them in the magic. Theo finds his dad's old red cap, falls asleep wearing it, and goes looking for a dream.">
+<meta name="theme-color" content="#1c0f07">
+<link rel="canonical" href="https://thedreamseries.com/">
+<link rel="icon" href="/dream-series/icon.png">
+<link rel="apple-touch-icon" href="/dream-series/icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="The Dream Series">
+<meta property="og:title" content="The Boy Who Went Looking for a Dream">
+<meta property="og:description" content="A story for kids and the parents who want to keep them in the magic. Theo finds his dad's old red cap, falls asleep wearing it, and goes looking for a dream.">
+<meta property="og:url" content="https://thedreamseries.com/">
+<meta property="og:image" content="https://thedreamseries.com/dream-series/attic.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Berkshire+Swash&family=Nunito:wght@500;700;800&display=swap">
+<style>
+body{margin:0}img{max-width:100%}
+:root{color-scheme:dark;--night:#1c0f07;--paper:#f8e3b6;--ink:#3a1d0b;--gold:#ffc861;--red:#b3261e;
+--l:max(4vw,16px,env(safe-area-inset-left,0px));--r:max(4vw,16px,env(safe-area-inset-right,0px))}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{background:var(--night);color:var(--paper);font:500 17px/1.5 Nunito,system-ui,sans-serif;overflow:hidden}
+h1,h2{font-family:"Berkshire Swash",Georgia,serif;font-weight:400;line-height:1.08;margin:0;text-wrap:balance}
+button,a.go{font:800 16px/1.2 Nunito,system-ui,sans-serif;cursor:pointer}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.stage{position:relative;height:100%;overflow:hidden;container-type:size}
+/* the painting covers the screen and keeps the box in view */
+.world{--w:max(100cqw,177.7cqh);--box:clamp(100cqw - var(--w),50cqw - .66*var(--w),0px);--boy:clamp(100cqw - var(--w),50cqw - .3*var(--w),0px);
+position:absolute;width:var(--w);aspect-ratio:1672/941;left:var(--box);top:calc((100cqh - var(--w)*.5628)*.7);
+transform-origin:66% 60%;transition:transform 1s cubic-bezier(.5,0,.3,1),opacity .55s .4s;animation:look 5s 1s cubic-bezier(.5,0,.25,1) backwards}
+@keyframes look{from{translate:calc(var(--boy) - var(--box)) 0}}
+.world>img{display:block;width:100%;height:100%}
+.open .world{transform:scale(1.75);opacity:0;pointer-events:none}
+.spot{position:absolute;border:0;background:none;padding:0;border-radius:24px;-webkit-tap-highlight-color:transparent}
+#box{left:52%;top:39%;width:28%;height:43%}
+#book{z-index:1;left:44%;top:83%;width:43%;height:16%}
+#box::before{content:"";pointer-events:none;position:absolute;inset:-22% -14%;border-radius:50%;background:radial-gradient(closest-side,#ffd27a88,#ffb84a33 55%,#ffb84a00);animation:glow 3.2s ease-in-out infinite}
+@keyframes glow{0%,100%{opacity:.25}50%{opacity:1}}
+.tag{position:absolute;left:50%;translate:-50% 0;background:var(--paper);color:var(--ink);padding:9px 16px;border-radius:6px;white-space:nowrap;box-shadow:0 3px 0 #0006;rotate:-2deg}
+#box .tag{top:58%}#book .tag{top:28%;rotate:1.5deg}
+.spot:hover .tag{background:#fff}
+/* the film shot of the box */
+.shot{--w:max(100cqw,min(177.7cqh,185cqw));position:absolute;width:var(--w);aspect-ratio:1284/716;left:clamp(100cqw - var(--w),50cqw - .57*var(--w),0px);top:calc((100cqh - var(--w)*.5576)*.5);opacity:0;pointer-events:none;transition:opacity .55s .4s}
+.shot>*{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+#still{opacity:0;transition:opacity .3s}
+.open .shot{opacity:1}.done #still{opacity:1}
+canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
+.top{position:absolute;inset:0 0 auto;padding:calc(env(safe-area-inset-top,0px) + 16px) var(--r) 60px var(--l);display:flex;gap:16px;justify-content:space-between;align-items:flex-start;background:linear-gradient(#1c0f07d9,#1c0f0700);pointer-events:none}
+.top h1{font-size:clamp(24px,2.5vw,38px);color:#fff1cf;padding-top:6px}
+.top nav{display:flex;gap:8px;flex:none;pointer-events:auto}
+.top button,.back{min-height:44px;padding:0 15px;border-radius:22px;border:1.5px solid #f8e3b688;background:#1c0f07b8;color:var(--paper)}
+.top button:hover,.back:hover{background:#4a2811}
+.inside{position:absolute;left:var(--l);top:50%;translate:0 -50%;width:min(390px,31cqw);max-height:76cqh;overflow-y:auto;visibility:hidden;opacity:0;transform:translateY(40px);transition:.7s;padding:4px}
+.done .inside{visibility:visible;opacity:1;transform:none}
+.card{background:var(--paper);color:var(--ink);border-radius:10px;overflow:hidden;box-shadow:0 6px 0 #0005;margin-bottom:14px}
+.card img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover}
+.card div{padding:16px 18px 18px}
+.card h2{font-size:27px}.card p{margin:8px 0 14px}
+.go,.soon{display:flex;align-items:center;justify-content:center;min-height:48px;border-radius:24px;padding:0 20px;font-weight:800;text-decoration:none}
+.go{background:var(--red);color:#fff}.go:hover{background:#8f1a13}
+.soon{border:2px dashed #3a1d0b80}
+dialog{border:0;padding:0;border-radius:12px;background:var(--paper);color:var(--ink);width:min(460px,calc(100vw - 32px));max-height:calc(100% - 40px);overflow-y:auto}
+dialog::backdrop{background:#120903c0}
+dialog .card{margin:0;box-shadow:none;border-radius:0}
+dialog .x{display:block;margin:0 18px 18px;width:calc(100% - 36px);min-height:44px;border:0;border-radius:22px;background:#3a1d0b1c;color:var(--ink)}
+#bookBox .card img{aspect-ratio:1200/929}
+@container (max-aspect-ratio:1/1){
+.shot{top:calc(31cqh - var(--w)*.27);-webkit-mask:linear-gradient(#0000,#000 14%,#000 82%,#0000);mask:linear-gradient(#0000,#000 14%,#000 82%,#0000)}
+.inside{left:0;right:0;margin:auto;top:auto;bottom:calc(env(safe-area-inset-bottom,0px) + 14px);translate:none;width:min(440px,100cqw - 32px);max-height:56cqh}}
+@media(max-width:600px){.top nav{flex-direction:column;align-items:flex-end}.card img{aspect-ratio:2/1}}
+@media(max-height:560px){.card img{display:none}}
+@media(prefers-reduced-motion:reduce){*,*::before{animation:none!important;transition:none!important}#box::before{opacity:.7}}
+</style>
+</head>
+<body>
+<main class="stage" id="stage">
+  <div class="world" id="world">
+    <img src="/dream-series/attic.jpg" alt="Theo sneezes in a sunlit attic. Across from him an old wooden box sits under a round window, its lid ajar.">
+    <button class="spot" id="book"><span class="tag">See the book</span></button>
+    <button class="spot" id="box"><span class="tag">Open the box</span></button>
+  </div>
+  <div class="shot" aria-hidden="true">
+    <video id="film" muted playsinline preload="auto" poster="/dream-series/box-start.jpg" src="/dream-series/box.mp4"></video>
+    <img id="still" src="/dream-series/box-open.jpg" alt="">
+  </div>
+  <canvas id="dust" aria-hidden="true"></canvas>
+  <section class="inside" id="inside" aria-label="Episodes" tabindex="-1"></section>
+  <header class="top">
+    <h1>The Boy Who Went Looking for a Dream</h1>
+    <nav><button id="parents">For parents</button><button id="sound" aria-pressed="false">Music off</button></nav>
+  </header>
+</main>
+<dialog id="bookBox" aria-label="The picture book"></dialog>
+<dialog id="parentBox" aria-labelledby="pt">
+  <div class="card"><div>
+    <h2 id="pt">For parents</h2>
+    <p>There's an age when we still believe our dreams are real. Then, little by little, the world talks us out of it. The Dream Series is for parents who want to keep their kids in the magic.</p>
+    <p>In this first story, Theo finds his dad's old red cap in the attic, falls asleep wearing it, and goes looking for a dream he wants back. An owl named Amaru shows him where dreams are kept.</p>
+    <p>The film runs about ten minutes and is narrated like someone reading to your child.</p>
+    <p>Good to know: Theo misses his dad in this story, and one dream ends with a fall into the dark. He wakes up safe in bed.</p>
+    <p>Something to ask afterward: what dream would you go back to?</p>
+    <p style="margin-bottom:0"><b>Remember your future.</b></p>
+  </div></div>
+  <button class="x">Back to the attic</button>
+</dialog>
+<script>
+{
+/* ---- Links: paste them between the quotes and "Coming soon" becomes a button ---- */
+const EPISODES=[
+ {title:"The Boy Who Went Looking for a Dream",line:"Have you ever wanted to find your dream?",art:"/dream-series/cap.jpg",alt:"Theo kneels by the open box, his dad's dusty red cap inside",youtube:"https://youtu.be/eyR7GUqYHrQ",channel:"https://www.youtube.com/@TheDreamSeries1"}
+];
+const BOOK={title:"The picture book",line:"Theo's whole journey in hardcover, to hold in your hands and read at bedtime.",art:"/dream-series/book-cover.jpg",alt:"Cover of The Boy Who Went Looking for a Dream, written by DeShawn Welch: Theo and Amaru the owl look up at a golden tower",soon:"Hardcover coming soon",buy:""};
+
+const $=i=>document.getElementById(i),stage=$('stage'),film=$('film'),calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const card=(o,url,label)=>`<article class="card"><img src="${o.art}" alt="${o.alt}"><div><h2>${o.title}</h2><p>${o.line}</p>${url?`<a class="go" href="${url}" target="_blank" rel="noopener">${label}</a>`:o.channel?`<a class="go" href="${o.channel}" target="_blank" rel="noopener">Coming soon on YouTube</a>`:`<span class="soon">${o.soon||'Coming soon'}</span>`}</div></article>`;
+$('inside').innerHTML=EPISODES.map(e=>card(e,e.youtube,'Watch on YouTube')).join('')+'<button class="back" id="back">Close the box</button>';
+$('bookBox').innerHTML=card(BOOK,BOOK.buy,'Get the book')+'<button class="x">Back to the attic</button>';
+
+/* ---- Sound: score tries at once; browsers that block it start on the first tap ---- */
+const score=new Audio('/dream-series/score.mp3');score.loop=true;score.preload='auto';
+let muted=false,ctx,out;const clips={};
+const label=()=>{const on=!score.paused&&!muted;$('sound').textContent=on?'Music on':'Music off';$('sound').setAttribute('aria-pressed',on)};
+const play=()=>score.play().then(()=>{label();for(const t of['click','touchend','keydown'])removeEventListener(t,wake,true)}).catch(()=>{});
+for(const n of['chime','rattle'])fetch('/dream-series/'+n+'.mp3').then(r=>r.arrayBuffer()).then(b=>clips[n]=b).catch(()=>{});
+const unlock=()=>{try{if(!ctx){ctx=new(window.AudioContext||window.webkitAudioContext)();out=ctx.createGain();out.connect(ctx.destination);out.gain.value=muted?0:1;
+  for(const n in clips)ctx.decodeAudioData(clips[n].slice(0),b=>clips[n]=b,()=>{})}ctx.resume()}catch(e){}};
+const wake=e=>{unlock();if(!e.target.closest?.('#sound'))play()};
+for(const t of['click','touchend','keydown'])addEventListener(t,wake,true);
+const hit=(n,g)=>{const b=clips[n];if(!ctx||!b?.duration)return;const s=ctx.createBufferSource(),v=ctx.createGain();s.buffer=b;v.gain.value=g;s.connect(v).connect(out);s.start()};
+$('sound').onclick=()=>{unlock();if(score.paused){muted=false;score.muted=false;play()}else{muted=!muted;score.muted=muted;label()}if(out)out.gain.value=muted?0:1};
+document.addEventListener('visibilitychange',()=>{if(document.hidden){score.wasOn=!score.paused;score.pause()}else if(score.wasOn)play()});
+play();
+
+/* ---- The box ---- */
+let timers=[];const later=(f,ms)=>timers.push(setTimeout(f,ms));
+const done=()=>{if(!stage.classList.contains('open')||stage.classList.contains('done'))return;stage.classList.add('done');$('inside').focus({preventScroll:true})};
+$('box').onclick=()=>{if(stage.classList.contains('open'))return;
+  stage.classList.add('open');
+  if(calm){later(()=>hit('chime',1),60);done();return}
+  film.currentTime=0;
+  later(()=>{film.play().catch(done);hit('rattle',1)},750);
+  later(()=>hit('chime',1.1),2650);
+  later(done,3700)};
+const close=()=>{timers.forEach(clearTimeout);timers=[];film.pause();stage.classList.remove('open','done');$('box').focus({preventScroll:true})};
+$('back').onclick=close;
+addEventListener('keydown',e=>{if(e.key==='Escape'&&!document.querySelector('dialog[open]')&&stage.classList.contains('open'))close()});
+$('book').onclick=()=>$('bookBox').showModal();
+$('parents').onclick=()=>$('parentBox').showModal();
+for(const d of document.querySelectorAll('dialog'))d.onclick=e=>{if(e.target===d||e.target.className==='x')d.close()};
+
+/* ---- Dust in the light ---- */
+const c=$('dust'),g=c.getContext('2d'),R=Math.random;let W,H,D;
+const size=()=>{D=Math.min(devicePixelRatio||1,2);W=c.clientWidth;H=c.clientHeight;c.width=W*D;c.height=H*D;if(calm)draw(0)};
+const motes=Array.from({length:110},()=>({x:R(),y:R(),r:.6+R()**3*2.6,s:.3+R(),p:R()*6.3}));
+const draw=t=>{g.setTransform(D,0,0,D,0,0);g.clearRect(0,0,W,H);g.fillStyle='#ffe3a3';
+  for(const m of motes){const x=((m.x-t*m.s*.0000045+Math.sin(t*.00022*m.s+m.p)*.012)%1+1)%1,y=((m.y+t*m.s*.000006)%1+1)%1;
+    g.globalAlpha=(.22+.5*(.5+.5*Math.sin(t*.0007*m.s+m.p)))*(1-Math.abs(y-.5)*1.2);g.beginPath();g.arc(x*W,y*H,m.r,0,6.3);g.fill()}};
+const run=t=>{draw(t);requestAnimationFrame(run)};
+const ro=new ResizeObserver(size);ro.observe(c);if(!calm)requestAnimationFrame(run);
+}
+</script>
+</body>
+</html>
