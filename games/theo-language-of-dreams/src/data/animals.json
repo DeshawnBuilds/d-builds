@@ -1,0 +1,65 @@
+{
+  "_note": "Observable facts, cultural stories and personal meaning are kept in separate fields and are never mixed in the game. No research citations have been added yet — 'references' stays empty until a reviewer supplies real sources. Do not invent citations.",
+  "animals": [
+    {
+      "id": "horse",
+      "displayName": "Black Horse",
+      "shortName": "horse",
+      "contentStatus": "complete",
+      "verificationStatus": "Facts are widely known, plain-language statements. Awaiting review by an equine educator before release. No formal citations attached.",
+      "assets": {
+        "stand": "animal.horse.stand",
+        "signature": "animal.horse.tap",
+        "greet": "animal.horse.greet",
+        "journalIllustration": "journal.illus.horse"
+      },
+      "animationStates": ["stand", "signature", "greet"],
+      "sounds": { "step": "hoof", "voice": "nicker" },
+      "habitat": "Grasslands, meadows and farms all over the world.",
+      "facts": [
+        "A horse's ears turn toward the thing it is listening to.",
+        "Horses can doze standing up, and lie down for deep sleep.",
+        "Horses live in groups called herds and feel safer with friends.",
+        "A horse may paw the ground with a front hoof.",
+        "Horses often step away from sudden movement and come closer when things are calm."
+      ],
+      "culturalSymbolism": [
+        "In many stories around the world, horses stand for freedom and long journeys.",
+        "Some storytellers say a horse is a helper that carries you somewhere new."
+      ],
+      "dreamInterpretations": [
+        "Some people say a dark horse in a dream is a mystery waiting to be known.",
+        "Some people say a running horse in a dream is a feeling that wants to move."
+      ],
+      "alternativeInterpretations": [
+        "Other people say a dream horse is simply a picture of something you saw or love.",
+        "Nobody knows for sure what a dream means. You get to wonder."
+      ],
+      "emotionalThemes": ["patience", "curiosity", "trust"],
+      "behavior": {
+        "signature": { "action": "tap", "sound": "hoof", "ring": true, "description": "taps a front hoof" },
+        "leave": "walks into the mist",
+        "whenRushed": "steps back a little",
+        "whenCalm": "comes closer"
+      },
+      "associatedPuzzles": ["find-groups", "follow-rhythm", "complete-pattern"],
+      "amaruDialogue": {
+        "observe": "amaru.dream.observe",
+        "space": "amaru.regulation.space",
+        "arrived": "amaru.regulation.arrived"
+      },
+      "references": []
+    },
+    { "id": "butterfly", "displayName": "Butterfly", "contentStatus": "development-placeholder", "habitat": "", "facts": [], "culturalSymbolism": [], "dreamInterpretations": [], "alternativeInterpretations": [], "emotionalThemes": ["change"], "references": [], "verificationStatus": "Not written yet." },
+    { "id": "elephant", "displayName": "Elephant", "contentStatus": "development-placeholder", "habitat": "", "facts": [], "culturalSymbolism": [], "dreamInterpretations": [], "alternativeInterpretations": [], "emotionalThemes": ["memory", "care"], "references": [], "verificationStatus": "Not written yet." },
+    { "id": "turtle", "displayName": "Turtle", "contentStatus": "development-placeholder", "habitat": "", "facts": [], "culturalSymbolism": [], "dreamInterpretations": [], "alternativeInterpretations": [], "emotionalThemes": ["steadiness"], "references": [], "verificationStatus": "Not written yet." },
+    { "id": "lion", "displayName": "Lion", "contentStatus": "development-placeholder", "habitat": "", "facts": [], "culturalSymbolism": [], "dreamInterpretations": [], "alternativeInterpretations": [], "emotionalThemes": ["courage"], "references": [], "verificationStatus": "Not written yet." },
+    { "id": "eagle", "displayName": "Eagle", "contentStatus": "development-placeholder", "habitat": "", "facts": [], "culturalSymbolism": [], "dreamInterpretations": [], "alternativeInterpretations": [], "emotionalThemes": ["seeing far"], "references": [], "verificationStatus": "Not written yet." },
+    { "id": "fox", "displayName": "Fox", "contentStatus": "development-placeholder", "habitat": "", "facts": [], "culturalSymbolism": [], "dreamInterpretations": [], "alternativeInterpretations": [], "emotionalThemes": ["cleverness"], "references": [], "verificationStatus": "Not written yet." },
+    { "id": "deer", "displayName": "Deer", "contentStatus": "development-placeholder", "habitat": "", "facts": [], "culturalSymbolism": [], "dreamInterpretations": [], "alternativeInterpretations": [], "emotionalThemes": ["gentleness"], "references": [], "verificationStatus": "Not written yet." },
+    { "id": "dolphin", "displayName": "Dolphin", "contentStatus": "development-placeholder", "habitat": "", "facts": [], "culturalSymbolism": [], "dreamInterpretations": [], "alternativeInterpretations": [], "emotionalThemes": ["play"], "references": [], "verificationStatus": "Not written yet." },
+    { "id": "hummingbird", "displayName": "Hummingbird", "contentStatus": "development-placeholder", "habitat": "", "facts": [], "culturalSymbolism": [], "dreamInterpretations": [], "alternativeInterpretations": [], "emotionalThemes": ["joy"], "references": [], "verificationStatus": "Not written yet." },
+    { "id": "polar-bear", "displayName": "Polar Bear", "contentStatus": "development-placeholder", "habitat": "", "facts": [], "culturalSymbolism": [], "dreamInterpretations": [], "alternativeInterpretations": [], "emotionalThemes": ["protection", "inner strength"], "references": [], "verificationStatus": "Not written yet. Theme from the Dream Series bible." },
+    { "id": "tiger", "displayName": "Tiger", "contentStatus": "development-placeholder", "habitat": "", "facts": [], "culturalSymbolism": [], "dreamInterpretations": [], "alternativeInterpretations": [], "emotionalThemes": ["instinct"], "references": [], "verificationStatus": "Not written yet. Theme from the Dream Series bible." }
+  ]
+}

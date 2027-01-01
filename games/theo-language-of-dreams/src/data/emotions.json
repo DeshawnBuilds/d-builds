@@ -1,0 +1,20 @@
+{
+  "_note": "Every choice is valid. The game never labels how a child actually feels; it only records what the child chose to say about the dream.",
+  "emotions": [
+    { "id": "curious", "label": "Curious", "asset": "emo.curious", "tone": 0, "response": "amaru.reflect.curious" },
+    { "id": "brave", "label": "Brave", "asset": "emo.brave", "tone": 1, "response": "amaru.reflect.brave" },
+    { "id": "nervous", "label": "Nervous", "asset": "emo.nervous", "tone": 2, "response": "amaru.reflect.nervous" },
+    { "id": "happy", "label": "Happy", "asset": "emo.happy", "tone": 3, "response": "amaru.reflect.happy" },
+    { "id": "peaceful", "label": "Peaceful", "asset": "emo.peaceful", "tone": 4, "response": "amaru.reflect.peaceful" },
+    { "id": "other", "label": "Something else", "asset": "emo.other", "tone": 5, "response": "amaru.reflect.other" }
+  ],
+  "colors": [
+    { "id": "gold", "label": "Gold", "hex": "#E3B95C" },
+    { "id": "blue", "label": "Blue", "hex": "#4A6FA5" },
+    { "id": "violet", "label": "Violet", "hex": "#8C78C9" },
+    { "id": "coral", "label": "Coral", "hex": "#E9947A" },
+    { "id": "green", "label": "Green", "hex": "#73806B" },
+    { "id": "silver", "label": "Silver", "hex": "#C7D4E5" }
+  ],
+  "stamps": ["sym.star", "sym.moon", "sym.spiral", "item.flower", "item.hoofprint", "obj.bird"]
+}

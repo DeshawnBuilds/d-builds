@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72" width="72" height="72"><defs><radialGradient id="pet" cx=".5" cy=".9" r=".9"><stop offset="0" stop-color="#8C78C9"/><stop offset="1" stop-color="#d5cbf5"/></radialGradient></defs>
+<path d="M36,36 C35,48 37,58 35,68" stroke="#5d6d55" stroke-width="3.2" fill="none" stroke-linecap="round"/>
+<path d="M36,54 C46,46 56,48 58,50 C54,58 44,60 36,56 Z" fill="#73806B" stroke="#55634d" stroke-width="1"/>
+<path d="M35,60 C26,54 18,56 16,58 C20,65 29,66 35,63 Z" fill="#86957d" stroke="#55634d" stroke-width="1"/>
+<ellipse cx="36" cy="16" rx="8.5" ry="12.5" transform="rotate(0 36 28)" fill="url(#pet)" stroke="#6a58a8" stroke-width="1"/><ellipse cx="36" cy="16" rx="8.5" ry="12.5" transform="rotate(72 36 28)" fill="url(#pet)" stroke="#6a58a8" stroke-width="1"/><ellipse cx="36" cy="16" rx="8.5" ry="12.5" transform="rotate(144 36 28)" fill="url(#pet)" stroke="#6a58a8" stroke-width="1"/><ellipse cx="36" cy="16" rx="8.5" ry="12.5" transform="rotate(216 36 28)" fill="url(#pet)" stroke="#6a58a8" stroke-width="1"/><ellipse cx="36" cy="16" rx="8.5" ry="12.5" transform="rotate(288 36 28)" fill="url(#pet)" stroke="#6a58a8" stroke-width="1"/>
+<circle cx="36" cy="28" r="6.5" fill="#E3B95C" stroke="#C98A3D" stroke-width="1.4"/><circle cx="34.5" cy="26.5" r="2" fill="#F2D27A"/></svg>

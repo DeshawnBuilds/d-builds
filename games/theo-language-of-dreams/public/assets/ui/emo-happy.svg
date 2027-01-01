@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 170 170" width="170" height="170"><defs>
+  <radialGradient id="bg" cx=".5" cy=".4" r=".75"><stop offset="0" stop-color="#F7CE86"/><stop offset="1" stop-color="#E9947A"/></radialGradient>
+  <radialGradient id="gl" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFF1C4"/><stop offset=".35" stop-color="#F2D27A" stop-opacity=".75"/><stop offset="1" stop-color="#E3B95C" stop-opacity="0"/></radialGradient>
+  <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F2D27A"/><stop offset=".5" stop-color="#C98A3D"/><stop offset="1" stop-color="#E3B95C"/></linearGradient>
+  <filter id="b2" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="2"/></filter>
+  <filter id="b5" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="5"/></filter>
+  <clipPath id="c"><circle cx="85" cy="85" r="74"/></clipPath></defs>
+  <circle cx="85" cy="87" r="80" fill="#1E2A44" opacity=".3" filter="url(#b2)"/>
+  <circle cx="85" cy="85" r="80" fill="url(#ring)"/>
+  <circle cx="85" cy="85" r="74" fill="url(#bg)"/>
+  <g clip-path="url(#c)">
+    <circle cx="85" cy="104" r="70" fill="url(#gl)"/>
+    <path d="M41,104 L27,104" stroke="#FFF1C4" stroke-width="4" stroke-linecap="round" opacity=".85"/><path d="M43.2,90.4 L20.3,83" stroke="#FFF1C4" stroke-width="4" stroke-linecap="round" opacity=".85"/><path d="M49.4,78.1 L38.1,69.9" stroke="#FFF1C4" stroke-width="4" stroke-linecap="round" opacity=".85"/><path d="M59.1,68.4 L45,49" stroke="#FFF1C4" stroke-width="4" stroke-linecap="round" opacity=".85"/><path d="M71.4,62.2 L67.1,48.8" stroke="#FFF1C4" stroke-width="4" stroke-linecap="round" opacity=".85"/><path d="M85,60 L85,36" stroke="#FFF1C4" stroke-width="4" stroke-linecap="round" opacity=".85"/><path d="M98.6,62.2 L102.9,48.8" stroke="#FFF1C4" stroke-width="4" stroke-linecap="round" opacity=".85"/><path d="M110.9,68.4 L125,49" stroke="#FFF1C4" stroke-width="4" stroke-linecap="round" opacity=".85"/><path d="M120.6,78.1 L131.9,69.9" stroke="#FFF1C4" stroke-width="4" stroke-linecap="round" opacity=".85"/><path d="M126.8,90.4 L149.7,83" stroke="#FFF1C4" stroke-width="4" stroke-linecap="round" opacity=".85"/><path d="M129,104 L143,104" stroke="#FFF1C4" stroke-width="4" stroke-linecap="round" opacity=".85"/>
+    <circle cx="85" cy="104" r="34" fill="#FFE9A8"/>
+    <circle cx="85" cy="104" r="34" fill="none" stroke="#E3B95C" stroke-width="3"/>
+    <circle cx="76" cy="94" r="12" fill="#fff" opacity=".35"/>
+    <path d="M0,118 Q40,96 85,114 T170,104 L170,170 L0,170Z" fill="#C9744F"/>
+    <path d="M0,134 Q50,116 100,132 T170,126 L170,170 L0,170Z" fill="#A9573C"/>
+    <path d="M36,128 q3,-8 6,0 M122,124 q3,-8 6,0 M78,140 q3,-7 6,0" fill="none" stroke="#FFE9A8" stroke-width="2" stroke-linecap="round" opacity=".7"/></g>
+  <circle cx="85" cy="85" r="74" fill="none" stroke="#E8E1D4" stroke-width="1.6" opacity=".55"/>
+  <path d="M28,58 A62,62 0 0 1 84,22" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".22"/></svg>

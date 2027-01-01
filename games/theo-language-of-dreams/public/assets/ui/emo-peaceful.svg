@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 170 170" width="170" height="170"><defs>
+  <radialGradient id="bg" cx=".5" cy=".4" r=".75"><stop offset="0" stop-color="#3F5F96"/><stop offset="1" stop-color="#16203A"/></radialGradient>
+  <radialGradient id="gl" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFF1C4"/><stop offset=".35" stop-color="#F2D27A" stop-opacity=".75"/><stop offset="1" stop-color="#E3B95C" stop-opacity="0"/></radialGradient>
+  <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F2D27A"/><stop offset=".5" stop-color="#C98A3D"/><stop offset="1" stop-color="#E3B95C"/></linearGradient>
+  <filter id="b2" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="2"/></filter>
+  <filter id="b5" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="5"/></filter>
+  <clipPath id="c"><circle cx="85" cy="85" r="74"/></clipPath></defs>
+  <circle cx="85" cy="87" r="80" fill="#1E2A44" opacity=".3" filter="url(#b2)"/>
+  <circle cx="85" cy="85" r="80" fill="url(#ring)"/>
+  <circle cx="85" cy="85" r="74" fill="url(#bg)"/>
+  <g clip-path="url(#c)">
+    <circle cx="85" cy="62" r="42" fill="#F2F5F7" opacity=".16" filter="url(#b5)"/>
+    <circle cx="85" cy="62" r="24" fill="#F2F5F7"/>
+    <circle cx="78" cy="56" r="5" fill="#C7D4E5" opacity=".6"/><circle cx="93" cy="68" r="3.4" fill="#C7D4E5" opacity=".6"/>
+    <rect x="0" y="102" width="170" height="70" fill="#1B2A4C"/>
+    <path d="M0,102 L170,102" stroke="#C7D4E5" stroke-width="1.2" opacity=".5"/>
+    <ellipse cx="85" cy="114" rx="22" ry="3.4" fill="#F2F5F7" opacity=".8"/>
+    <ellipse cx="85" cy="124" rx="30" ry="2.6" fill="#F2F5F7" opacity=".5"/>
+    <ellipse cx="85" cy="134" rx="20" ry="2.2" fill="#F2F5F7" opacity=".35"/>
+    <ellipse cx="85" cy="144" rx="28" ry="2" fill="#F2F5F7" opacity=".22"/>
+    <path d="M22,118 h22 M126,122 h24 M34,138 h16 M120,140 h18" stroke="#C7D4E5" stroke-width="1.4" stroke-linecap="round" opacity=".35"/>
+    <path d="M38,40.5 Q38,44 41.5,44 Q38,44 38,47.5 Q38,44 34.5,44 Q38,44 38,40.5Z" fill="#fff" opacity="0.8"/><path d="M132,33 Q132,36 135,36 Q132,36 132,39 Q132,36 129,36 Q132,36 132,33Z" fill="#fff" opacity="0.7"/><circle cx="120" cy="70" r="1.3" fill="#fff"/><circle cx="48" cy="78" r="1.2" fill="#fff"/><circle cx="60" cy="30" r="1.1" fill="#fff"/></g>
+  <circle cx="85" cy="85" r="74" fill="none" stroke="#E8E1D4" stroke-width="1.6" opacity=".55"/>
+  <path d="M28,58 A62,62 0 0 1 84,22" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".22"/></svg>

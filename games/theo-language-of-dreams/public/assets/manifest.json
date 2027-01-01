@@ -1,0 +1,744 @@
+{
+ "version": 1,
+ "note": "Change 'file' (and 'type' to 'image' for PNG/WebP/JPG) to replace any asset. width/height are logical game pixels and must not change.",
+ "assets": {
+  "env.attic.far": {
+   "file": "environments/attic/far.svg",
+   "type": "svg",
+   "width": 1408,
+   "height": 792,
+   "raster": 1,
+   "layer": "1 Distant sky",
+   "placeholder": true
+  },
+  "env.attic.back": {
+   "file": "environments/attic/back.svg",
+   "type": "svg",
+   "width": 1408,
+   "height": 792,
+   "raster": 1,
+   "layer": "2 Background structures",
+   "placeholder": true
+  },
+  "env.attic.main": {
+   "file": "environments/attic/main.svg",
+   "type": "svg",
+   "width": 1408,
+   "height": 792,
+   "raster": 1,
+   "layer": "3 Primary environment",
+   "placeholder": true
+  },
+  "env.attic.light": {
+   "file": "environments/attic/light.svg",
+   "type": "svg",
+   "width": 1408,
+   "height": 792,
+   "raster": 1,
+   "layer": "7 Atmosphere (additive)",
+   "placeholder": true
+  },
+  "env.attic.fg": {
+   "file": "environments/attic/fg.svg",
+   "type": "svg",
+   "width": 1408,
+   "height": 792,
+   "raster": 1,
+   "layer": "6 Foreground",
+   "placeholder": true
+  },
+  "env.bedroom.far.day": {
+   "file": "environments/bedroom/far.day.svg",
+   "type": "svg",
+   "width": 1408,
+   "height": 792,
+   "raster": 1,
+   "layer": "1 Distant sky",
+   "placeholder": true
+  },
+  "env.bedroom.far.night": {
+   "file": "environments/bedroom/far.night.svg",
+   "type": "svg",
+   "width": 1408,
+   "height": 792,
+   "raster": 1,
+   "layer": "1 Distant sky",
+   "placeholder": true
+  },
+  "env.bedroom.back": {
+   "file": "environments/bedroom/back.svg",
+   "type": "svg",
+   "width": 1408,
+   "height": 792,
+   "raster": 1,
+   "layer": "2 Background structures",
+   "placeholder": true
+  },
+  "env.bedroom.main": {
+   "file": "environments/bedroom/main.svg",
+   "type": "svg",
+   "width": 1408,
+   "height": 792,
+   "raster": 1,
+   "layer": "3 Primary environment",
+   "placeholder": true
+  },
+  "env.bedroom.fg": {
+   "file": "environments/bedroom/fg.svg",
+   "type": "svg",
+   "width": 1408,
+   "height": 792,
+   "raster": 1,
+   "layer": "6 Foreground",
+   "placeholder": true
+  },
+  "env.threshold.far": {
+   "file": "environments/threshold/far.svg",
+   "type": "svg",
+   "width": 1408,
+   "height": 792,
+   "raster": 1,
+   "layer": "1 Distant sky",
+   "placeholder": true
+  },
+  "env.threshold.fg": {
+   "file": "environments/threshold/fg.svg",
+   "type": "svg",
+   "width": 1408,
+   "height": 792,
+   "raster": 1,
+   "layer": "6 Foreground",
+   "placeholder": true
+  },
+  "obj.moon": {
+   "file": "environments/threshold/objects/moon.svg",
+   "type": "svg",
+   "width": 720,
+   "height": 720,
+   "raster": 1.25,
+   "layer": "3 Primary environment",
+   "placeholder": true
+  },
+  "env.library.far": {
+   "file": "environments/library/far.svg",
+   "type": "svg",
+   "width": 1408,
+   "height": 792,
+   "raster": 1,
+   "layer": "1 Architectural depth",
+   "placeholder": true
+  },
+  "env.library.back": {
+   "file": "environments/library/back.svg",
+   "type": "svg",
+   "width": 1408,
+   "height": 792,
+   "raster": 1,
+   "layer": "2 Background structures",
+   "placeholder": true
+  },
+  "env.library.main": {
+   "file": "environments/library/main.svg",
+   "type": "svg",
+   "width": 1408,
+   "height": 792,
+   "raster": 1,
+   "layer": "3 Primary environment",
+   "placeholder": true
+  },
+  "env.library.fg": {
+   "file": "environments/library/fg.svg",
+   "type": "svg",
+   "width": 1408,
+   "height": 792,
+   "raster": 1,
+   "layer": "6 Foreground",
+   "placeholder": true
+  },
+  "env.meadow.far": {
+   "file": "environments/meadow/far.svg",
+   "type": "svg",
+   "width": 1408,
+   "height": 792,
+   "raster": 1,
+   "layer": "1 Distant sky",
+   "placeholder": true
+  },
+  "env.meadow.back": {
+   "file": "environments/meadow/back.svg",
+   "type": "svg",
+   "width": 1408,
+   "height": 792,
+   "raster": 1,
+   "layer": "2 Background structures",
+   "placeholder": true
+  },
+  "env.meadow.main": {
+   "file": "environments/meadow/main.svg",
+   "type": "svg",
+   "width": 1408,
+   "height": 792,
+   "raster": 1,
+   "layer": "3 Primary environment",
+   "placeholder": true
+  },
+  "env.meadow.fg": {
+   "file": "environments/meadow/fg.svg",
+   "type": "svg",
+   "width": 1408,
+   "height": 792,
+   "raster": 1,
+   "layer": "6 Foreground",
+   "placeholder": true
+  },
+  "obj.mist": {
+   "file": "environments/meadow/objects/mist.svg",
+   "type": "svg",
+   "width": 1408,
+   "height": 320,
+   "raster": 1,
+   "layer": "7 Atmosphere",
+   "placeholder": true
+  },
+  "obj.box.closed": {
+   "file": "objects/box-closed.svg",
+   "type": "svg",
+   "width": 300,
+   "height": 230,
+   "raster": 2,
+   "layer": "4 Interactive objects",
+   "placeholder": true
+  },
+  "obj.box.open": {
+   "file": "objects/box-open.svg",
+   "type": "svg",
+   "width": 300,
+   "height": 300,
+   "raster": 2,
+   "layer": "4 Interactive objects",
+   "placeholder": true
+  },
+  "obj.journal": {
+   "file": "objects/journal.svg",
+   "type": "svg",
+   "width": 170,
+   "height": 130,
+   "raster": 2,
+   "layer": "4 Interactive objects",
+   "placeholder": true
+  },
+  "obj.sketchbook": {
+   "file": "objects/sketchbook.svg",
+   "type": "svg",
+   "width": 190,
+   "height": 120,
+   "raster": 2,
+   "layer": "4 Interactive objects",
+   "placeholder": true
+  },
+  "obj.curtain": {
+   "file": "objects/curtain.svg",
+   "type": "svg",
+   "width": 150,
+   "height": 330,
+   "raster": 2,
+   "layer": "4 Interactive objects",
+   "placeholder": true
+  },
+  "obj.feather": {
+   "file": "objects/feather.svg",
+   "type": "svg",
+   "width": 80,
+   "height": 170,
+   "raster": 2,
+   "layer": "4 Interactive objects",
+   "placeholder": true
+  },
+  "obj.clock": {
+   "file": "objects/clock.svg",
+   "type": "svg",
+   "width": 150,
+   "height": 110,
+   "raster": 2,
+   "layer": "4 Interactive objects",
+   "placeholder": true
+  },
+  "obj.drawing.staircase": {
+   "file": "objects/drawing-staircase.svg",
+   "type": "svg",
+   "width": 230,
+   "height": 300,
+   "raster": 2,
+   "layer": "4 Interactive objects",
+   "placeholder": true
+  },
+  "obj.sketch.nightrunner": {
+   "file": "objects/sketch-nightrunner.svg",
+   "type": "svg",
+   "width": 560,
+   "height": 400,
+   "raster": 2,
+   "layer": "8 Interface (story view)",
+   "placeholder": true
+  },
+  "obj.trace.nightrunner": {
+   "file": "objects/trace-nightrunner.svg",
+   "type": "svg",
+   "width": 200,
+   "height": 90,
+   "raster": 2,
+   "layer": "4 Interactive objects",
+   "placeholder": true
+  },
+  "obj.bird": {
+   "file": "objects/bird.svg",
+   "type": "svg",
+   "width": 72,
+   "height": 60,
+   "raster": 2,
+   "layer": "4 Interactive objects",
+   "placeholder": true
+  },
+  "obj.star": {
+   "file": "objects/star.svg",
+   "type": "svg",
+   "width": 64,
+   "height": 64,
+   "raster": 2,
+   "layer": "4 Interactive objects",
+   "placeholder": true
+  },
+  "obj.globe.gold": {
+   "file": "objects/globe-gold.svg",
+   "type": "svg",
+   "width": 200,
+   "height": 200,
+   "raster": 2,
+   "layer": "4 Interactive objects",
+   "placeholder": true
+  },
+  "obj.globe.sleeping": {
+   "file": "objects/globe-sleeping.svg",
+   "type": "svg",
+   "width": 200,
+   "height": 200,
+   "raster": 2,
+   "layer": "4 Interactive objects",
+   "placeholder": true
+  },
+  "globe.inner.nightrunner": {
+   "file": "objects/globe-inner-nightrunner.svg",
+   "type": "svg",
+   "width": 124,
+   "height": 124,
+   "raster": 2,
+   "layer": "4 Interactive objects",
+   "placeholder": true
+  },
+  "obj.orb.navy": {
+   "file": "objects/orb-navy.svg",
+   "type": "svg",
+   "width": 70,
+   "height": 70,
+   "raster": 2,
+   "layer": "4 Interactive objects",
+   "placeholder": true
+  },
+  "obj.book.float.a": {
+   "file": "objects/book-float-a.svg",
+   "type": "svg",
+   "width": 120,
+   "height": 80,
+   "raster": 2,
+   "layer": "5 Characters and animals",
+   "placeholder": true
+  },
+  "obj.book.float.b": {
+   "file": "objects/book-float-b.svg",
+   "type": "svg",
+   "width": 120,
+   "height": 80,
+   "raster": 2,
+   "layer": "5 Characters and animals",
+   "placeholder": true
+  },
+  "char.theo.stand": {
+   "file": "characters/theo-stand.svg",
+   "type": "svg",
+   "width": 200,
+   "height": 400,
+   "raster": 2,
+   "layer": "5 Characters",
+   "placeholder": true
+  },
+  "char.theo.sit": {
+   "file": "characters/theo-sit.svg",
+   "type": "svg",
+   "width": 240,
+   "height": 280,
+   "raster": 2,
+   "layer": "5 Characters",
+   "placeholder": true
+  },
+  "char.theo.reach": {
+   "file": "characters/theo-reach.svg",
+   "type": "svg",
+   "width": 260,
+   "height": 400,
+   "raster": 2,
+   "layer": "5 Characters",
+   "placeholder": true
+  },
+  "char.theo.float": {
+   "file": "characters/theo-float.svg",
+   "type": "svg",
+   "width": 360,
+   "height": 300,
+   "raster": 2,
+   "layer": "5 Characters",
+   "placeholder": true
+  },
+  "char.theo.sleep": {
+   "file": "characters/theo-sleep.svg",
+   "type": "svg",
+   "width": 300,
+   "height": 170,
+   "raster": 2,
+   "layer": "5 Characters",
+   "placeholder": true
+  },
+  "char.amaru.perch": {
+   "file": "characters/amaru-perch.svg",
+   "type": "svg",
+   "width": 260,
+   "height": 320,
+   "raster": 2,
+   "layer": "5 Characters",
+   "placeholder": true
+  },
+  "char.amaru.fly": {
+   "file": "characters/amaru-fly.svg",
+   "type": "svg",
+   "width": 460,
+   "height": 280,
+   "raster": 2,
+   "layer": "5 Characters",
+   "placeholder": true
+  },
+  "char.amaru.portrait": {
+   "file": "characters/amaru-portrait.svg",
+   "type": "svg",
+   "width": 180,
+   "height": 180,
+   "raster": 2,
+   "layer": "8 Interface (dialogue)",
+   "placeholder": true
+  },
+  "animal.horse.stand": {
+   "file": "animals/horse-stand.svg",
+   "type": "svg",
+   "width": 560,
+   "height": 440,
+   "raster": 2,
+   "layer": "5 Animals",
+   "placeholder": true
+  },
+  "animal.horse.tap": {
+   "file": "animals/horse-tap.svg",
+   "type": "svg",
+   "width": 560,
+   "height": 440,
+   "raster": 2,
+   "layer": "5 Animals",
+   "placeholder": true
+  },
+  "animal.horse.greet": {
+   "file": "animals/horse-greet.svg",
+   "type": "svg",
+   "width": 560,
+   "height": 440,
+   "raster": 2,
+   "layer": "5 Animals",
+   "placeholder": true
+  },
+  "journal.book": {
+   "file": "journal/book.svg",
+   "type": "svg",
+   "width": 1100,
+   "height": 640,
+   "raster": 1.5,
+   "layer": "8 Interface (journal)",
+   "placeholder": true
+  },
+  "journal.page": {
+   "file": "journal/page.svg",
+   "type": "svg",
+   "width": 520,
+   "height": 590,
+   "raster": 1.5,
+   "layer": "8 Interface (journal)",
+   "placeholder": true
+  },
+  "journal.illus.horse": {
+   "file": "journal/illus-horse.svg",
+   "type": "svg",
+   "width": 380,
+   "height": 280,
+   "raster": 2,
+   "layer": "8 Interface (journal)",
+   "placeholder": true
+  },
+  "journal.illus.three": {
+   "file": "journal/illus-three.svg",
+   "type": "svg",
+   "width": 380,
+   "height": 280,
+   "raster": 2,
+   "layer": "8 Interface (journal)",
+   "placeholder": true
+  },
+  "item.flower": {
+   "file": "objects/item-flower.svg",
+   "type": "svg",
+   "width": 72,
+   "height": 72,
+   "raster": 2,
+   "layer": "8 Interface (puzzles)",
+   "placeholder": true
+  },
+  "item.stone": {
+   "file": "objects/item-stone.svg",
+   "type": "svg",
+   "width": 72,
+   "height": 72,
+   "raster": 2,
+   "layer": "8 Interface (puzzles)",
+   "placeholder": true
+  },
+  "item.book": {
+   "file": "objects/item-book.svg",
+   "type": "svg",
+   "width": 72,
+   "height": 72,
+   "raster": 2,
+   "layer": "8 Interface (puzzles)",
+   "placeholder": true
+  },
+  "item.hoofprint": {
+   "file": "objects/item-hoofprint.svg",
+   "type": "svg",
+   "width": 72,
+   "height": 72,
+   "raster": 2,
+   "layer": "8 Interface (puzzles)",
+   "placeholder": true
+  },
+  "sym.star": {
+   "file": "symbols/sym-star.svg",
+   "type": "svg",
+   "width": 110,
+   "height": 110,
+   "raster": 2,
+   "layer": "8 Interface (puzzles)",
+   "placeholder": true
+  },
+  "sym.moon": {
+   "file": "symbols/sym-moon.svg",
+   "type": "svg",
+   "width": 110,
+   "height": 110,
+   "raster": 2,
+   "layer": "8 Interface (puzzles)",
+   "placeholder": true
+  },
+  "sym.spiral": {
+   "file": "symbols/sym-spiral.svg",
+   "type": "svg",
+   "width": 110,
+   "height": 110,
+   "raster": 2,
+   "layer": "8 Interface (puzzles)",
+   "placeholder": true
+  },
+  "emo.curious": {
+   "file": "ui/emo-curious.svg",
+   "type": "svg",
+   "width": 170,
+   "height": 170,
+   "raster": 2,
+   "layer": "8 Interface (reflection)",
+   "placeholder": true
+  },
+  "emo.brave": {
+   "file": "ui/emo-brave.svg",
+   "type": "svg",
+   "width": 170,
+   "height": 170,
+   "raster": 2,
+   "layer": "8 Interface (reflection)",
+   "placeholder": true
+  },
+  "emo.nervous": {
+   "file": "ui/emo-nervous.svg",
+   "type": "svg",
+   "width": 170,
+   "height": 170,
+   "raster": 2,
+   "layer": "8 Interface (reflection)",
+   "placeholder": true
+  },
+  "emo.happy": {
+   "file": "ui/emo-happy.svg",
+   "type": "svg",
+   "width": 170,
+   "height": 170,
+   "raster": 2,
+   "layer": "8 Interface (reflection)",
+   "placeholder": true
+  },
+  "emo.peaceful": {
+   "file": "ui/emo-peaceful.svg",
+   "type": "svg",
+   "width": 170,
+   "height": 170,
+   "raster": 2,
+   "layer": "8 Interface (reflection)",
+   "placeholder": true
+  },
+  "emo.other": {
+   "file": "ui/emo-other.svg",
+   "type": "svg",
+   "width": 170,
+   "height": 170,
+   "raster": 2,
+   "layer": "8 Interface (reflection)",
+   "placeholder": true
+  },
+  "fx.glow": {
+   "file": "particles/glow.svg",
+   "type": "svg",
+   "width": 256,
+   "height": 256,
+   "raster": 1,
+   "layer": "7 Atmosphere",
+   "placeholder": true
+  },
+  "fx.dust": {
+   "file": "particles/dust.svg",
+   "type": "svg",
+   "width": 32,
+   "height": 32,
+   "raster": 1,
+   "layer": "7 Atmosphere",
+   "placeholder": true
+  },
+  "fx.sparkle": {
+   "file": "particles/sparkle.svg",
+   "type": "svg",
+   "width": 64,
+   "height": 64,
+   "raster": 1,
+   "layer": "7 Atmosphere",
+   "placeholder": true
+  },
+  "fx.firefly": {
+   "file": "particles/firefly.svg",
+   "type": "svg",
+   "width": 48,
+   "height": 48,
+   "raster": 1,
+   "layer": "7 Atmosphere",
+   "placeholder": true
+  },
+  "fx.ring": {
+   "file": "particles/ring.svg",
+   "type": "svg",
+   "width": 256,
+   "height": 256,
+   "raster": 1,
+   "layer": "7 Atmosphere",
+   "placeholder": true
+  },
+  "fx.vignette": {
+   "file": "particles/vignette.svg",
+   "type": "svg",
+   "width": 1408,
+   "height": 792,
+   "raster": 0.5,
+   "layer": "7 Atmosphere",
+   "placeholder": true
+  },
+  "ui.paper": {
+   "file": "ui/paper.svg",
+   "type": "svg",
+   "width": 980,
+   "height": 600,
+   "raster": 1.25,
+   "layer": "8 Interface",
+   "placeholder": true
+  },
+  "ui.icon.back": {
+   "file": "ui/icon-back.svg",
+   "type": "svg",
+   "width": 64,
+   "height": 64,
+   "raster": 2,
+   "layer": "8 Interface",
+   "placeholder": true
+  },
+  "ui.icon.grownups": {
+   "file": "ui/icon-grownups.svg",
+   "type": "svg",
+   "width": 64,
+   "height": 64,
+   "raster": 2,
+   "layer": "8 Interface",
+   "placeholder": true
+  },
+  "ui.icon.again": {
+   "file": "ui/icon-again.svg",
+   "type": "svg",
+   "width": 64,
+   "height": 64,
+   "raster": 2,
+   "layer": "8 Interface",
+   "placeholder": true
+  },
+  "ui.icon.ear": {
+   "file": "ui/icon-ear.svg",
+   "type": "svg",
+   "width": 64,
+   "height": 64,
+   "raster": 2,
+   "layer": "8 Interface",
+   "placeholder": true
+  },
+  "ui.icon.pencil": {
+   "file": "ui/icon-pencil.svg",
+   "type": "svg",
+   "width": 64,
+   "height": 64,
+   "raster": 2,
+   "layer": "8 Interface",
+   "placeholder": true
+  },
+  "ui.icon.eraser": {
+   "file": "ui/icon-eraser.svg",
+   "type": "svg",
+   "width": 64,
+   "height": 64,
+   "raster": 2,
+   "layer": "8 Interface",
+   "placeholder": true
+  },
+  "ui.icon.next": {
+   "file": "ui/icon-next.svg",
+   "type": "svg",
+   "width": 64,
+   "height": 64,
+   "raster": 2,
+   "layer": "8 Interface",
+   "placeholder": true
+  }
+ }
+}

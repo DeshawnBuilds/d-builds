@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 170 170" width="170" height="170"><defs>
+  <radialGradient id="bg" cx=".5" cy=".4" r=".75"><stop offset="0" stop-color="#F4EEE2"/><stop offset="1" stop-color="#DCD2BF"/></radialGradient>
+  <radialGradient id="gl" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#FFF1C4"/><stop offset=".35" stop-color="#F2D27A" stop-opacity=".75"/><stop offset="1" stop-color="#E3B95C" stop-opacity="0"/></radialGradient>
+  <linearGradient id="ring" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#F2D27A"/><stop offset=".5" stop-color="#C98A3D"/><stop offset="1" stop-color="#E3B95C"/></linearGradient>
+  <filter id="b2" x="-40%" y="-40%" width="180%" height="180%"><feGaussianBlur stdDeviation="2"/></filter>
+  <filter id="b5" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="5"/></filter>
+  <clipPath id="c"><circle cx="85" cy="85" r="74"/></clipPath></defs>
+  <circle cx="85" cy="87" r="80" fill="#1E2A44" opacity=".3" filter="url(#b2)"/>
+  <circle cx="85" cy="85" r="80" fill="url(#ring)"/>
+  <circle cx="85" cy="85" r="74" fill="url(#bg)"/>
+  <g clip-path="url(#c)">
+    <path d="M85,85 m-6,0 a6,6 0 1 1 12,2 a14,14 0 1 1 -26,-6 a24,24 0 1 1 46,10 a36,36 0 1 1 -68,-16" fill="none" stroke="#8C78C9" stroke-width="9" stroke-linecap="round" opacity=".85"/>
+    <path d="M46,76 a40,40 0 0 1 30,-30" fill="none" stroke="#4A6FA5" stroke-width="9" stroke-linecap="round" opacity=".9"/>
+    <path d="M113,92 a24,24 0 0 1 -18,16" fill="none" stroke="#E9947A" stroke-width="9" stroke-linecap="round" opacity=".9"/>
+    <path d="M70,80 a14,14 0 0 1 14,-10" fill="none" stroke="#E3B95C" stroke-width="9" stroke-linecap="round"/>
+    <path d="M122,116 l4.6,10 l11,1.2 l-8.2,7.4 l2.4,10.8 l-9.8,-5.6 l-9.8,5.6 l2.4,-10.8 l-8.2,-7.4 l11,-1.2Z" fill="#fff" fill-opacity=".6" stroke="#C98A3D" stroke-width="2.4" stroke-linejoin="round" stroke-dasharray="4 3.4"/>
+    <circle cx="44" cy="124" r="5" fill="#73806B" opacity=".8"/><circle cx="58" cy="136" r="3" fill="#4A6FA5" opacity=".8"/><circle cx="128" cy="48" r="4" fill="#E3B95C"/></g>
+  <circle cx="85" cy="85" r="74" fill="none" stroke="#E8E1D4" stroke-width="1.6" opacity=".55"/>
+  <path d="M28,58 A62,62 0 0 1 84,22" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".22"/></svg>

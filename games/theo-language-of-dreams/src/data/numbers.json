@@ -1,0 +1,482 @@
+{
+ "_note": "Numbers never carry unlucky or threatening meanings in this game. Themes are proposed mythology, not numerology claims.",
+ "numbers": [
+  {
+   "id": "1",
+   "value": 1,
+   "name": "One",
+   "theme": "Beginning",
+   "themeStatus": "Provisional creative theme for the game mythology. Not a fact and not a prediction.",
+   "contentStatus": "development-placeholder",
+   "mathFacts": [
+    "One is the first counting number.",
+    "One of anything is a single thing."
+   ],
+   "countingActivities": [],
+   "patternRecognition": {
+    "repeating": "111",
+    "clock": "1:11",
+    "skipCount": [
+     1,
+     2,
+     3,
+     4
+    ]
+   },
+   "visual": {
+    "pips": 1,
+    "shape": null
+   },
+   "culturalInterpretations": [],
+   "emotionalThemes": [],
+   "puzzleConfig": {},
+   "environmentalApplications": [],
+   "references": [],
+   "verificationStatus": "Math facts checked. Other fields not written yet."
+  },
+  {
+   "id": "2",
+   "value": 2,
+   "name": "Two",
+   "theme": "Connection",
+   "themeStatus": "Provisional creative theme for the game mythology. Not a fact and not a prediction.",
+   "contentStatus": "development-placeholder",
+   "mathFacts": [
+    "Two comes after one.",
+    "A pair is two things.",
+    "Two is an even number."
+   ],
+   "countingActivities": [],
+   "patternRecognition": {
+    "repeating": "222",
+    "clock": "2:22",
+    "skipCount": [
+     2,
+     4,
+     6,
+     8
+    ]
+   },
+   "visual": {
+    "pips": 2,
+    "shape": null
+   },
+   "culturalInterpretations": [],
+   "emotionalThemes": [],
+   "puzzleConfig": {},
+   "environmentalApplications": [],
+   "references": [],
+   "verificationStatus": "Math facts checked. Other fields not written yet."
+  },
+  {
+   "id": "3",
+   "value": 3,
+   "name": "Three",
+   "theme": "Expression and harmony",
+   "themeStatus": "Provisional creative theme for the game mythology. Not a fact and not a prediction.",
+   "contentStatus": "complete",
+   "mathFacts": [
+    "Three comes after two and before four.",
+    "A triangle has three sides and three corners.",
+    "Three is an odd number.",
+    "One and two make three."
+   ],
+   "countingActivities": [
+    "Count three slow hoof taps.",
+    "Find three birds on a branch.",
+    "Clap three times, as slowly as you like."
+   ],
+   "patternRecognition": {
+    "repeating": "333",
+    "clock": "3:33",
+    "skipCount": [
+     3,
+     6,
+     9,
+     12
+    ]
+   },
+   "visual": {
+    "pips": 3,
+    "shape": "triangle"
+   },
+   "culturalInterpretations": [
+    "Many old stories come in threes: three wishes, three bears, three little pigs.",
+    "Some people say three feels complete, like a beginning, a middle and an end.",
+    "Some people notice a number again and again and feel it is saying hello. Other people say it is just a happy chance."
+   ],
+   "emotionalThemes": [
+    "expression",
+    "harmony"
+   ],
+   "puzzleConfig": {
+    "groups": true,
+    "rhythm": true,
+    "pattern": true
+   },
+   "environmentalApplications": [
+    "birds",
+    "stars",
+    "clock",
+    "hoof taps",
+    "rings of light"
+   ],
+   "references": [],
+   "verificationStatus": "Math facts checked. Cultural lines are phrased as possibilities and await editorial review. No citations attached."
+  },
+  {
+   "id": "4",
+   "value": 4,
+   "name": "Four",
+   "theme": "Foundation",
+   "themeStatus": "Provisional creative theme for the game mythology. Not a fact and not a prediction.",
+   "contentStatus": "development-placeholder",
+   "mathFacts": [
+    "Four comes after three.",
+    "A square has four sides.",
+    "Two and two make four."
+   ],
+   "countingActivities": [],
+   "patternRecognition": {
+    "repeating": "444",
+    "clock": "4:44",
+    "skipCount": [
+     4,
+     8,
+     12,
+     16
+    ]
+   },
+   "visual": {
+    "pips": 4,
+    "shape": "square"
+   },
+   "culturalInterpretations": [],
+   "emotionalThemes": [],
+   "puzzleConfig": {},
+   "environmentalApplications": [],
+   "references": [],
+   "verificationStatus": "Math facts checked. Other fields not written yet."
+  },
+  {
+   "id": "5",
+   "value": 5,
+   "name": "Five",
+   "theme": "Change",
+   "themeStatus": "Provisional creative theme for the game mythology. Not a fact and not a prediction.",
+   "contentStatus": "development-placeholder",
+   "mathFacts": [
+    "Five comes after four.",
+    "One hand has five fingers.",
+    "Five is an odd number."
+   ],
+   "countingActivities": [],
+   "patternRecognition": {
+    "repeating": "555",
+    "clock": "5:55",
+    "skipCount": [
+     5,
+     10,
+     15,
+     20
+    ]
+   },
+   "visual": {
+    "pips": 5,
+    "shape": "pentagon"
+   },
+   "culturalInterpretations": [],
+   "emotionalThemes": [],
+   "puzzleConfig": {},
+   "environmentalApplications": [],
+   "references": [],
+   "verificationStatus": "Math facts checked. Other fields not written yet."
+  },
+  {
+   "id": "6",
+   "value": 6,
+   "name": "Six",
+   "theme": "Care",
+   "themeStatus": "Provisional creative theme for the game mythology. Not a fact and not a prediction.",
+   "contentStatus": "development-placeholder",
+   "mathFacts": [
+    "Six comes after five.",
+    "Three and three make six.",
+    "A hexagon has six sides."
+   ],
+   "countingActivities": [],
+   "patternRecognition": {
+    "repeating": "666",
+    "clock": "6:66",
+    "skipCount": [
+     6,
+     12,
+     18,
+     24
+    ]
+   },
+   "visual": {
+    "pips": 6,
+    "shape": "hexagon"
+   },
+   "culturalInterpretations": [],
+   "emotionalThemes": [],
+   "puzzleConfig": {},
+   "environmentalApplications": [],
+   "references": [],
+   "verificationStatus": "Math facts checked. Other fields not written yet."
+  },
+  {
+   "id": "7",
+   "value": 7,
+   "name": "Seven",
+   "theme": "Reflection",
+   "themeStatus": "Provisional creative theme for the game mythology. Not a fact and not a prediction.",
+   "contentStatus": "development-placeholder",
+   "mathFacts": [
+    "Seven comes after six.",
+    "A week has seven days.",
+    "Seven is an odd number."
+   ],
+   "countingActivities": [],
+   "patternRecognition": {
+    "repeating": "777",
+    "clock": "7:77",
+    "skipCount": [
+     7,
+     14,
+     21,
+     28
+    ]
+   },
+   "visual": {
+    "pips": 7,
+    "shape": null
+   },
+   "culturalInterpretations": [],
+   "emotionalThemes": [],
+   "puzzleConfig": {},
+   "environmentalApplications": [],
+   "references": [],
+   "verificationStatus": "Math facts checked. Other fields not written yet."
+  },
+  {
+   "id": "8",
+   "value": 8,
+   "name": "Eight",
+   "theme": "Balance",
+   "themeStatus": "Provisional creative theme for the game mythology. Not a fact and not a prediction.",
+   "contentStatus": "development-placeholder",
+   "mathFacts": [
+    "Eight comes after seven.",
+    "Four and four make eight.",
+    "An octagon has eight sides."
+   ],
+   "countingActivities": [],
+   "patternRecognition": {
+    "repeating": "888",
+    "clock": "8:88",
+    "skipCount": [
+     8,
+     16,
+     24,
+     32
+    ]
+   },
+   "visual": {
+    "pips": 8,
+    "shape": "octagon"
+   },
+   "culturalInterpretations": [],
+   "emotionalThemes": [],
+   "puzzleConfig": {},
+   "environmentalApplications": [],
+   "references": [],
+   "verificationStatus": "Math facts checked. Other fields not written yet."
+  },
+  {
+   "id": "9",
+   "value": 9,
+   "name": "Nine",
+   "theme": "Completion",
+   "themeStatus": "Provisional creative theme for the game mythology. Not a fact and not a prediction.",
+   "contentStatus": "development-placeholder",
+   "mathFacts": [
+    "Nine comes after eight.",
+    "Three groups of three make nine."
+   ],
+   "countingActivities": [],
+   "patternRecognition": {
+    "repeating": "999",
+    "clock": "9:99",
+    "skipCount": [
+     9,
+     18,
+     27,
+     36
+    ]
+   },
+   "visual": {
+    "pips": 9,
+    "shape": null
+   },
+   "culturalInterpretations": [],
+   "emotionalThemes": [],
+   "puzzleConfig": {},
+   "environmentalApplications": [],
+   "references": [],
+   "verificationStatus": "Math facts checked. Other fields not written yet."
+  },
+  {
+   "id": "10",
+   "value": 10,
+   "name": "Ten",
+   "theme": "New cycles",
+   "themeStatus": "Provisional creative theme for the game mythology. Not a fact and not a prediction.",
+   "contentStatus": "development-placeholder",
+   "mathFacts": [
+    "Ten comes after nine.",
+    "Two hands have ten fingers.",
+    "Five and five make ten."
+   ],
+   "countingActivities": [],
+   "patternRecognition": {
+    "repeating": "1010",
+    "clock": "10:10",
+    "skipCount": [
+     10,
+     20,
+     30,
+     40
+    ]
+   },
+   "visual": {
+    "pips": 10,
+    "shape": null
+   },
+   "culturalInterpretations": [],
+   "emotionalThemes": [],
+   "puzzleConfig": {},
+   "environmentalApplications": [],
+   "references": [],
+   "verificationStatus": "Math facts checked. Other fields not written yet."
+  },
+  {
+   "id": "11",
+   "value": 11,
+   "name": "Eleven",
+   "theme": "Intuition",
+   "themeStatus": "Provisional creative theme for the game mythology. Not a fact and not a prediction.",
+   "contentStatus": "development-placeholder",
+   "mathFacts": [
+    "Eleven comes after ten.",
+    "Ten and one make eleven."
+   ],
+   "countingActivities": [],
+   "patternRecognition": {
+    "repeating": "1111",
+    "clock": "11:11",
+    "skipCount": [
+     11,
+     22,
+     33,
+     44
+    ]
+   },
+   "visual": {
+    "pips": 11,
+    "shape": null
+   },
+   "culturalInterpretations": [],
+   "emotionalThemes": [],
+   "puzzleConfig": {},
+   "environmentalApplications": [],
+   "references": [],
+   "verificationStatus": "Math facts checked. Other fields not written yet."
+  },
+  {
+   "id": "12",
+   "value": 12,
+   "name": "Twelve",
+   "theme": "Community",
+   "themeStatus": "Provisional creative theme for the game mythology. Not a fact and not a prediction.",
+   "contentStatus": "development-placeholder",
+   "mathFacts": [
+    "Twelve comes after eleven.",
+    "A year has twelve months.",
+    "A dozen is twelve things."
+   ],
+   "countingActivities": [],
+   "patternRecognition": {
+    "repeating": "1212",
+    "clock": "12:12",
+    "skipCount": [
+     12,
+     24,
+     36,
+     48
+    ]
+   },
+   "visual": {
+    "pips": 12,
+    "shape": null
+   },
+   "culturalInterpretations": [],
+   "emotionalThemes": [],
+   "puzzleConfig": {},
+   "environmentalApplications": [],
+   "references": [],
+   "verificationStatus": "Math facts checked. Other fields not written yet."
+  }
+ ],
+ "patterns": [
+  {
+   "pattern": "111",
+   "numberId": "1"
+  },
+  {
+   "pattern": "222",
+   "numberId": "2"
+  },
+  {
+   "pattern": "333",
+   "numberId": "3"
+  },
+  {
+   "pattern": "444",
+   "numberId": "4"
+  },
+  {
+   "pattern": "555",
+   "numberId": "5"
+  },
+  {
+   "pattern": "666",
+   "numberId": "6"
+  },
+  {
+   "pattern": "777",
+   "numberId": "7"
+  },
+  {
+   "pattern": "888",
+   "numberId": "8"
+  },
+  {
+   "pattern": "999",
+   "numberId": "9"
+  },
+  {
+   "pattern": "1010",
+   "numberId": "10"
+  },
+  {
+   "pattern": "1111",
+   "numberId": "11"
+  },
+  {
+   "pattern": "1212",
+   "numberId": "12"
+  }
+ ]
+}

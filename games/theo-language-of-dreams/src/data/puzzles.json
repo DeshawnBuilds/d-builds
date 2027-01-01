@@ -1,0 +1,41 @@
+{
+  "_note": "\"$n\" is replaced by the adventure's number. countOffset is added to $n (never below 1). Attempts are unlimited and nothing is timed.",
+  "puzzles": [
+    {
+      "id": "find-groups",
+      "type": "find-groups",
+      "title": "Find the Groups",
+      "intro": "puzzle.groups.intro",
+      "groups": [
+        { "item": "item.flower", "countOffset": 0 },
+        { "item": "obj.bird", "countOffset": -1 },
+        { "item": "item.stone", "countOffset": 0 },
+        { "item": "item.book", "countOffset": 1 },
+        { "item": "obj.star", "countOffset": 0 },
+        { "item": "item.hoofprint", "countOffset": 2 }
+      ]
+    },
+    {
+      "id": "follow-rhythm",
+      "type": "rhythm",
+      "title": "Follow the Rhythm",
+      "intro": "puzzle.rhythm.intro",
+      "padAsset": "item.hoofprint",
+      "rounds": [
+        { "beats": "$n", "gapMs": 800 },
+        { "beats": "$n", "gapMs": 550 }
+      ]
+    },
+    {
+      "id": "complete-pattern",
+      "type": "pattern",
+      "title": "Complete the Pattern",
+      "intro": "puzzle.pattern.intro",
+      "symbols": ["sym.star", "sym.moon", "sym.spiral"],
+      "rounds": [
+        { "repeats": 3, "blanks": [6, 7, 8] },
+        { "repeats": 3, "blanks": [4, 6, 8] }
+      ]
+    }
+  ]
+}

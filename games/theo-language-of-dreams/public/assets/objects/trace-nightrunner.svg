@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 90" width="200" height="90"><defs><filter id="g" x="-50%" y="-80%" width="200%" height="260%"><feGaussianBlur stdDeviation="5"/></filter>
+<filter id="s" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation=".6"/></filter></defs>
+<g transform="translate(38,56) scale(1,.62)" opacity="0.95">
+  <g fill="#E3B95C" opacity=".7" filter="url(#g)"><path transform="translate(0,0) rotate(-78) scale(1.25)" d="M-14,12 C-21,-4 -13,-19 0,-19 C13,-19 21,-4 14,12 L6.5,12 C11,0 7,-9.5 0,-9.5 C-7,-9.5 -11,0 -6.5,12 Z"/></g>
+  <g fill="#F2D27A" filter="url(#s)"><path transform="translate(0,0) rotate(-78) scale(1)" d="M-14,12 C-21,-4 -13,-19 0,-19 C13,-19 21,-4 14,12 L6.5,12 C11,0 7,-9.5 0,-9.5 C-7,-9.5 -11,0 -6.5,12 Z"/></g>
+</g>
+<g transform="translate(102,40) scale(1,.62)" opacity="0.8">
+  <g fill="#E3B95C" opacity=".7" filter="url(#g)"><path transform="translate(0,0) rotate(-84) scale(1.0625)" d="M-14,12 C-21,-4 -13,-19 0,-19 C13,-19 21,-4 14,12 L6.5,12 C11,0 7,-9.5 0,-9.5 C-7,-9.5 -11,0 -6.5,12 Z"/></g>
+  <g fill="#F2D27A" filter="url(#s)"><path transform="translate(0,0) rotate(-84) scale(0.85)" d="M-14,12 C-21,-4 -13,-19 0,-19 C13,-19 21,-4 14,12 L6.5,12 C11,0 7,-9.5 0,-9.5 C-7,-9.5 -11,0 -6.5,12 Z"/></g>
+</g>
+<g transform="translate(160,50) scale(1,.62)" opacity="0.62">
+  <g fill="#E3B95C" opacity=".7" filter="url(#g)"><path transform="translate(0,0) rotate(-74) scale(0.875)" d="M-14,12 C-21,-4 -13,-19 0,-19 C13,-19 21,-4 14,12 L6.5,12 C11,0 7,-9.5 0,-9.5 C-7,-9.5 -11,0 -6.5,12 Z"/></g>
+  <g fill="#F2D27A" filter="url(#s)"><path transform="translate(0,0) rotate(-74) scale(0.7)" d="M-14,12 C-21,-4 -13,-19 0,-19 C13,-19 21,-4 14,12 L6.5,12 C11,0 7,-9.5 0,-9.5 C-7,-9.5 -11,0 -6.5,12 Z"/></g>
+</g></svg>

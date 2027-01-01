@@ -1,0 +1,60 @@
+{
+  "_note": "Each adventure is pure data: swap animalId, numberId, environmentId, puzzles and dialogue to make a new dream. \"$n\" means the adventure's number.",
+  "cycle": [
+    "Notice a feeling", "Discover a mysterious invitation", "Enter a dream", "Encounter an animal",
+    "Observe its behavior", "Return to the waking world", "Discover repeating numerical patterns",
+    "Solve interactive puzzles", "Revisit the dream or Library", "Reflect with Amaru",
+    "Choose personal meaning", "Create a journal entry"
+  ],
+  "adventures": [
+    {
+      "id": "night-runner",
+      "title": "The Night Runner",
+      "status": "playable",
+      "animalId": "horse",
+      "numberId": "3",
+      "emotionalThemes": ["patience", "curiosity", "trust"],
+      "environmentId": "meadow",
+      "globe": { "inner": "globe.inner.nightrunner", "position": [640, 320] },
+      "invitation": { "sketchAsset": "obj.sketch.nightrunner", "line": "sketch.nightrunner" },
+      "trace": { "asset": "obj.trace.nightrunner", "line": "trace.found" },
+      "signature": { "count": "$n", "gapMs": 1150 },
+      "clues": [
+        { "id": "birds", "type": "birds", "asset": "obj.bird", "line": "clue.birds" },
+        { "id": "stars", "type": "stars", "asset": "obj.star", "line": "clue.stars" },
+        { "id": "clock", "type": "clock", "line": "clue.clock" }
+      ],
+      "puzzles": ["find-groups", "follow-rhythm", "complete-pattern"],
+      "regulation": {
+        "rapidTapCount": 3, "rapidTapWindowMs": 1500,
+        "baseRatePerSec": 0.02, "quietRatePerSec": 0.045, "breathCycleBonus": 0.26,
+        "breathInMs": 4000, "breathOutMs": 5000, "breathCycles": 3
+      },
+      "journal": { "numberIllustration": "journal.illus.three" },
+      "steps": [
+        { "id": "feeling", "cycle": [1], "scene": "Attic", "hint": "hint.feeling" },
+        { "id": "invitation", "cycle": [2], "scene": "Attic", "hint": "hint.invitation" },
+        { "id": "sleep", "cycle": [3], "scene": "Bedroom", "hint": "hint.sleep" },
+        { "id": "dream", "cycle": [3, 4, 5], "scene": "DreamWorld", "hint": "hint.dream" },
+        { "id": "waking", "cycle": [6, 7], "scene": "Bedroom", "hint": "hint.waking" },
+        { "id": "puzzles", "cycle": [8], "scene": "Bedroom", "hint": "hint.puzzles" },
+        { "id": "return-sleep", "cycle": [9], "scene": "Bedroom", "hint": "hint.sleep" },
+        { "id": "return", "cycle": [9], "scene": "DreamWorld", "hint": "hint.return" },
+        { "id": "reflect", "cycle": [10, 11], "scene": "DreamWorld", "hint": "hint.reflect" },
+        { "id": "trace", "cycle": [12], "scene": "Attic", "hint": "hint.trace" },
+        { "id": "complete", "cycle": [], "scene": "Attic", "hint": "hint.free" }
+      ]
+    }
+  ],
+  "sleepingGlobes": [
+    { "id": "sleeping-1", "status": "development-placeholder", "animalId": "butterfly", "numberId": "5", "position": [400, 300] },
+    { "id": "sleeping-2", "status": "development-placeholder", "animalId": "turtle", "numberId": "4", "position": [880, 290] },
+    { "id": "sleeping-3", "status": "development-placeholder", "animalId": "deer", "numberId": "2", "position": [290, 440] },
+    { "id": "sleeping-4", "status": "development-placeholder", "animalId": "dolphin", "numberId": "7", "position": [990, 440] }
+  ],
+  "fragments": [
+    { "id": "staircase", "asset": "obj.drawing.staircase", "line": "fragment.staircase", "available": "always" },
+    { "id": "stone", "asset": "item.stone", "line": "fragment.stone", "available": "always" },
+    { "id": "night-runner-sketch", "asset": "obj.sketch.nightrunner", "line": "sketch.nightrunner", "available": "night-runner:invitation" }
+  ]
+}

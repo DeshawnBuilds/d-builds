@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 72" width="72" height="72"><defs><linearGradient id="cv" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#5f85bd"/><stop offset="1" stop-color="#34507e"/></linearGradient></defs>
+<path d="M12,22 L44,12 L62,18 L62,52 L30,62 L12,56 Z" fill="#2a3f66" stroke="#1d2b48" stroke-width="1.2" stroke-linejoin="round"/>
+<path d="M30,28 L62,18 L62,52 L30,62 Z" fill="#E8E1D4" stroke="#b9ae98" stroke-width="1"/>
+<path d="M33,33 L60,24.5 M33,39 L60,30.5 M33,45 L60,36.5 M33,51 L60,42.5 M33,57 L60,48.5" stroke="#b9ae98" stroke-width=".9"/>
+<path d="M12,22 L44,12 L62,18 L30,28 Z" fill="url(#cv)" stroke="#E3B95C" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M12,22 L30,28 L30,62 L12,56 Z" fill="#3d5c90" stroke="#E3B95C" stroke-width="1.6" stroke-linejoin="round"/>
+<path d="M37,15.2L38.2,18.3L41.5,18.6L39.2,20.7L39.8,23.8L37,22.3L34,24.2L35,20.7L32.4,18.5L35.7,18.2Z" fill="#F2D27A" transform="skewX(-20) translate(7,0)"/>
+<path d="M17,30 L26,33 M17,50 L26,53" stroke="#E3B95C" stroke-width="1.6" stroke-linecap="round"/></svg>

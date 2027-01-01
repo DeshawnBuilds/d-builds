@@ -1,0 +1,94 @@
+{
+  "_note": "Coordinates are scene pixels (1280x720). Sprites are placed by bottom-centre. Planes: far, back, main, objects, characters, fg, atmosphere. Swap art in public/assets/manifest.json; change layout here.",
+  "attic": {
+    "name": "The Attic",
+    "music": "attic",
+    "ambience": "attic",
+    "layers": [
+      { "asset": "env.attic.far", "plane": "far" },
+      { "asset": "env.attic.back", "plane": "back" },
+      { "asset": "env.attic.main", "plane": "main" },
+      { "asset": "env.attic.fg", "plane": "fg" }
+    ],
+    "lights": [{ "asset": "env.attic.light", "alpha": [0.5, 0.85], "periodMs": 7000 }],
+    "glows": [{ "x": 130, "y": 352, "size": 340, "color": "#E3B95C", "alpha": [0.28, 0.42], "periodMs": 3400 }],
+    "particles": [{ "type": "dust", "area": [470, 110, 520, 540], "count": 34, "color": "#F2D27A" }],
+    "vignette": 0.9,
+    "points": {
+      "theo": [545, 625], "box": [760, 610], "journal": [370, 668], "sketchbook": [250, 432],
+      "feather": [1110, 560], "curtain": [1046, 96], "window": [900, 235, 118], "trace": [640, 676]
+    }
+  },
+  "bedroom": {
+    "name": "Theo's Bedroom",
+    "music": "bedroom",
+    "ambience": "room",
+    "layers": [
+      { "asset": "env.bedroom.far.day", "plane": "far", "variantKey": "far" },
+      { "asset": "env.bedroom.back", "plane": "back" },
+      { "asset": "env.bedroom.main", "plane": "main" },
+      { "asset": "env.bedroom.fg", "plane": "fg" }
+    ],
+    "particles": [{ "type": "dust", "area": [380, 120, 300, 420], "count": 14, "color": "#F2F5F7" }],
+    "vignette": 0.8,
+    "variants": {
+      "day": { "far": "env.bedroom.far.day", "tint": "#FFFFFF", "glows": [{ "x": 520, "y": 230, "size": 520, "color": "#F2D27A", "alpha": [0.1, 0.16], "periodMs": 6000 }] },
+      "night": { "far": "env.bedroom.far.night", "tint": "#7C8BC6", "glows": [
+        { "x": 655, "y": 392, "size": 460, "color": "#E3B95C", "alpha": [0.5, 0.62], "periodMs": 3800 },
+        { "x": 520, "y": 230, "size": 420, "color": "#C7D4E5", "alpha": [0.16, 0.24], "periodMs": 5200 }
+      ] }
+    },
+    "points": {
+      "theo": [420, 660], "theoSleep": [1030, 512], "bed": [760, 400, 470, 240], "clock": [722, 470],
+      "clockDisplay": [0.2, 0.3, 0.6, 0.38], "drawing": [230, 400], "drawingStars": [40, 24, 150, 66],
+      "window": [520, 230, 112], "birds": [450, 590, 272]
+    }
+  },
+  "threshold": {
+    "name": "The Threshold",
+    "music": "threshold",
+    "ambience": "wind",
+    "layers": [
+      { "asset": "env.threshold.far", "plane": "far" },
+      { "asset": "env.threshold.fg", "plane": "fg" }
+    ],
+    "particles": [{ "type": "gold", "area": [0, 0, 1280, 720], "count": 46, "color": "#F2D27A" }],
+    "vignette": 0.6,
+    "points": { "moon": [760, 330] }
+  },
+  "library": {
+    "name": "The Great Library of Dreams",
+    "music": "library",
+    "ambience": "hall",
+    "layers": [
+      { "asset": "env.library.far", "plane": "far" },
+      { "asset": "env.library.back", "plane": "back" },
+      { "asset": "env.library.main", "plane": "main" },
+      { "asset": "env.library.fg", "plane": "fg" }
+    ],
+    "glows": [{ "x": 640, "y": 600, "size": 760, "color": "#F2D27A", "alpha": [0.1, 0.18], "periodMs": 6400 }],
+    "particles": [{ "type": "gold", "area": [120, 60, 1040, 520], "count": 30, "color": "#F2D27A" }],
+    "vignette": 0.8,
+    "points": {
+      "theo": [520, 650], "amaru": [190, 380], "doorway": [1120, 400, 44, 80], "orb": [790, 215],
+      "floor": [640, 600], "books": [[330, 180], [960, 150]]
+    }
+  },
+  "meadow": {
+    "name": "The Moonlit Meadow",
+    "music": "dream",
+    "ambience": "meadow",
+    "layers": [
+      { "asset": "env.meadow.far", "plane": "far" },
+      { "asset": "env.meadow.back", "plane": "back" },
+      { "asset": "env.meadow.main", "plane": "main" },
+      { "asset": "env.meadow.fg", "plane": "fg" }
+    ],
+    "particles": [{ "type": "fireflies", "area": [60, 380, 1160, 300], "count": 16, "color": "#F2D27A" }],
+    "vignette": 0.8,
+    "points": {
+      "theo": [400, 650], "amaru": [170, 520], "animalFar": [930, 455], "animalNear": [800, 612],
+      "animalExit": [1180, 430], "mist": [640, 470]
+    }
+  }
+}

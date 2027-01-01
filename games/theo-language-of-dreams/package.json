@@ -1,0 +1,24 @@
+{
+  "name": "theo-language-of-dreams",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Theo and the Language of Dreams — The Dream Engine V0.1 (Soul-Tech Studios)",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "art": "node tools/art/generate.mjs",
+    "test:e2e": "node tools/e2e.mjs"
+  },
+  "dependencies": {
+    "@fontsource/berkshire-swash": "^5.0.0",
+    "@fontsource/nunito": "^5.0.0",
+    "phaser": "^3.90.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3",
+    "vite": "^6.0.0"
+  }
+}
